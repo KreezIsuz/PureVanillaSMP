@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Pure Vanilla SMP - Official Minecraft Server</title>
     <meta name="description" content="Join The Pure Vanilla SMP, the definitive vanilla multiplayer experience. IP: thepurevanillasmp.mcsh.io. Port: 19132. Crossplay Java & Bedrock.">
-    <!-- FontAwesome for the PayPal and Discord Icons -->
+    <!-- FontAwesome para los Iconos -->
     <link rel="stylesheet" href="https://cloudflare.com">
     <style>
         :root {
@@ -93,28 +93,30 @@
             text-transform: uppercase;
             letter-spacing: 1px;
             color: var(--text-muted);
-            margin-bottom: 15px;
+            margin-bottom: 10px;
             font-weight: bold;
         }
 
         .panel-data {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             font-family: 'Courier New', Courier, monospace;
             color: #ffffff;
             background: rgba(0, 0, 0, 0.4);
-            padding: 8px 12px;
+            padding: 6px 10px;
             border-radius: 4px;
             border: 1px dashed rgba(57, 255, 20, 0.3);
             width: 90%;
             word-break: break-all;
-            margin: 5px 0;
+            margin: 4px 0;
         }
 
         .panel-icon {
-            font-size: 3rem;
+            font-size: 2.5rem;
             margin-bottom: 15px;
+            margin-top: 5px;
         }
 
+        .fa-globe { color: var(--neon-green); text-shadow: 0 0 10px var(--neon-glow); }
         .fa-paypal { color: #00457C; text-shadow: 0 0 10px rgba(0, 69, 124, 0.5); }
         .fa-discord { color: #5865F2; text-shadow: 0 0 10px rgba(88, 101, 242, 0.5); }
 
@@ -171,22 +173,23 @@
     <!-- 3-Column Top Interface Area -->
     <div class="interface-container">
         
-        <!-- Panel 1: IP & Bedrock Port Connection Info -->
+        <!-- Panel 1: IP & Bedrock Port Connection Info (Con icono de red global abajo del título) -->
         <div class="neon-panel">
             <div class="panel-title">Server Connection Info</div>
+            <i class="fas fa-globe panel-icon"></i>
             <div class="panel-data">IP: thepurevanillasmp.mcsh.io</div>
             <div class="panel-data">Bedrock Port: 19132</div>
         </div>
 
         <!-- Panel 2: Clickable Donate Panel -->
-        <a href="https://www.paypal.com/paypalme/tufelizamigo" target="_blank" class="neon-panel">
+        <a href="https://paypal.com" target="_blank" class="neon-panel">
             <div class="panel-title">Support The Server</div>
             <i class="fab fa-paypal panel-icon"></i>
             <div class="btn-text">Donate via PayPal</div>
         </a>
 
         <!-- Panel 3: Clickable Discord Panel -->
-        <a href="https://discord.gg/bQMeMrjRJf" target="_blank" class="neon-panel">
+        <a href="https://discord.gg" target="_blank" class="neon-panel">
             <div class="panel-title">Join Our Community</div>
             <i class="fab fa-discord panel-icon"></i>
             <div class="btn-text">Join Our Discord Server!</div>

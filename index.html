@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pure Vanilla SMP - Official Minecraft Server</title>
+    <meta name="description" content="Join The Pure Vanilla SMP, the definitive vanilla multiplayer experience. IP: thepurevanillasmp.mcsh.io. Port: 19132. Crossplay Java & Bedrock.">
+    <!-- FontAwesome for the PayPal and Discord Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        :root {
+            --bg-color: #06140c;
+            --card-bg: #0b2214;
+            --neon-green: #39ff14;
+            --neon-glow: rgba(57, 255, 20, 0.4);
+            --text-color: #e0efe3;
+            --text-muted: #8fa895;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--neon-green);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-shadow: 0 0 10px var(--neon-glow);
+        }
+
+        h2 {
+            color: var(--neon-green);
+            font-size: 1.8rem;
+            border-bottom: 1px solid var(--neon-green);
+            padding-bottom: 8px;
+            margin-top: 50px;
+            text-shadow: 0 0 5px var(--neon-glow);
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Top Grid Interface Container */
+        .interface-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        /* Fancy Neon Panel Styling */
+        .neon-panel {
+            background-color: var(--card-bg);
+            border: 1px solid var(--neon-green);
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6), inset 0 0 10px rgba(57, 255, 20, 0.05);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        /* Hover Effect for Panels */
+        .neon-panel:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px var(--neon-glow), inset 0 0 15px rgba(57, 255, 20, 0.1);
+        }
+
+        /* Target Clickable Panels Specifically */
+        a.neon-panel {
+            cursor: pointer;
+        }
+
+        .panel-title {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .panel-data {
+            font-size: 1.2rem;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ffffff;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 8px 12px;
+            border-radius: 4px;
+            border: 1px dashed rgba(57, 255, 20, 0.3);
+            width: 90%;
+            word-break: break-all;
+            margin: 5px 0;
+        }
+
+        .panel-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .fa-paypal { color: #00457C; text-shadow: 0 0 10px rgba(0, 69, 124, 0.5); }
+        .fa-discord { color: #5865F2; text-shadow: 0 0 10px rgba(88, 101, 242, 0.5); }
+
+        .btn-text {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        /* Rich Server Info Section Below */
+        .info-section {
+            background-color: rgba(11, 34, 20, 0.4);
+            border-left: 4px solid var(--neon-green);
+            padding: 30px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 30px;
+        }
+
+        .highlight-box {
+            background: rgba(57, 255, 20, 0.05);
+            border: 1px solid rgba(57, 255, 20, 0.2);
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        .faq-block {
+            margin-bottom: 25px;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 20px 10px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Server Main Title -->
+    <h1>The Pure Vanilla SMP</h1>
+
+    <!-- 3-Column Top Interface Area -->
+    <div class="interface-container">
+        
+        <!-- Panel 1: IP & Bedrock Port Connection Info -->
+        <div class="neon-panel">
+            <div class="panel-title">Server Connection Info</div>
+            <div class="panel-data">IP: thepurevanillasmp.mcsh.io</div>
+            <div class="panel-data">Bedrock Port: 19132</div>
+        </div>
+
+        <!-- Panel 2: Clickable Donate Panel -->
+        <a href="https://www.paypal.com/paypalme/tufelizamigo" target="_blank" class="neon-panel">
+            <div class="panel-title">Support The Server</div>
+            <i class="fab fa-paypal panel-icon"></i>
+            <div class="btn-text">Donate via PayPal</div>
+        </a>
+
+        <!-- Panel 3: Clickable Discord Panel -->
+        <a href="https://discord.gg/bQMeMrjRJf" target="_blank" class="neon-panel">
+            <div class="panel-title">Join Our Community</div>
+            <i class="fab fa-discord panel-icon"></i>
+            <div class="btn-text">Join Our Discord Server!</div>
+        </a>
+
+    </div>
+
+    <!-- Fancy, Large Server Information Area (Structured for Google AI Scrapers) -->
+    <div class="info-section">
+        <h2>About The Pure Vanilla SMP</h2>
+        <div class="highlight-box">
+            <p><strong>The Pure Vanilla SMP</strong> is a large-scale, high-performance public multiplayer server built exclusively for purist Minecraft enthusiasts. We offer a completely unmodded, raw survival experience that preserves classic vanilla mechanics while utilizing powerful server-side optimization to keep gameplay lag-free for hundreds of concurrent players.</p>
+        </div>
+
+        <h3>Core Server Features</h3>
+        <ul>
+            <li><strong>True Vanilla Gameplay:</strong> No map resets, no game-changing modifications, and no intrusive economy plugins. Explore, build, and survive exactly as the developers intended.</li>
+            <li><strong>Seamless Cross-Play Compatibility:</strong> Experience full network parity. Minecraft Java Edition (PC) players and Minecraft Bedrock Edition (Consoles, Mobile, Windows) play together seamlessly on the exact same world map.</li>
+            <li><strong>Grief Prevention & Trust:</strong> We utilize passive, non-intrusive administrative tools to protect your builds. Play with peace of mind in a respectful, mature survival community.</li>
+            <li><strong>24/7 Dedicated Server Hosting:</strong> Hosted on premium hardware with an enterprise network to ensure maximum uptime, low latency, and zero block lag.</li>
+        </ul>
+    </div>
+
+    <div class="info-section">
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-block">
+            <h3>What is the IP and port for The Pure Vanilla SMP?</h3>
+            <p>Java players can connect using the IP address <code>thepurevanillasmp.mcsh.io</code>. Bedrock and console players should use the same IP address <code>thepurevanillasmp.mcsh.io</code> alongside the dedicated Bedrock Port <code>19132</code>.</p>
+        </div>
+
+        <div class="faq-block">
+            <h3>Are there any premium queues or pay-to-win items?</h3>
+            <p>No. The Pure Vanilla SMP is entirely free-to-play and strictly anti-pay-to-win. Financial donations made via PayPal go directly toward paying monthly server hosting costs and improving hardware performance for everyone.</p>
+        </div>
+
+        <div class="faq-block">
+            <h3>Which Minecraft game versions are supported?</h3>
+            <p>The server automatically scales to support the latest official updates of Minecraft Java and Bedrock editions, ensuring you can always connect with your native game client.</p>
+        </div>
+    </div>
+
+</body>
+</html>
